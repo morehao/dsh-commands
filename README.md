@@ -49,7 +49,7 @@ npx -y skills add morehao/agent-skills --skill tech-design -g -a universal -y
 
 **插件走 npm；依赖技能由技能控制台包直接装到共享目录。**
 
-要求：dsh `>=0.2.1-rc.3 <0.3.0-0`（`engines.dsh`）+ Node.js `>=22.20`；低于该范围的宿主会在 bundle 加载阶段被跳过。
+要求：dsh `>=0.2.1-rc.3`（`engines.dsh`，只设下界）+ Node.js `>=22.20`；低于该范围的宿主会在 bundle 加载阶段被跳过。
 
 ```bash
 # 退出 dsh 客户端后执行，装完再启动
